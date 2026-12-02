@@ -2,14 +2,14 @@
 # This file is distributed under the same license as the Wicket theme.
 msgid ""
 msgstr ""
-"Project-Id-Version: Wicket 2.1.43\n"
+"Project-Id-Version: Wicket 2.1.50\n"
 "Report-Msgid-Bugs-To: https://wicket.io\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-09-29T20:11:47+00:00\n"
+"POT-Creation-Date: 2026-12-01T21:38:39+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: wicket-theme\n"
@@ -1023,6 +1023,11 @@ msgctxt "label"
 msgid "Button"
 msgstr ""
 
+#. translators: ACF field group: Header Settings.
+msgctxt "label"
+msgid "Button Label"
+msgstr ""
+
 #. translators: ACF field group: Header Settings, Block - Banner, Shared - Button Style.
 msgctxt "label"
 msgid "Button Style"
@@ -1106,6 +1111,11 @@ msgstr ""
 #. translators: ACF field group: Block - Sidebar/Contextual Nav.
 msgctxt "label"
 msgid "Carets"
+msgstr ""
+
+#. translators: ACF field group: Header Settings.
+msgctxt "label"
+msgid "Cart & Search"
 msgstr ""
 
 #. translators: ACF field group: Block - Listing, Shared - Taxonomy.
@@ -2027,6 +2037,15 @@ msgid "Nav Main Label"
 msgstr ""
 
 #. translators: ACF field group: Theme Styling Options.
+msgid "Nav Main Label Hover"
+msgstr ""
+
+#. translators: ACF field group: Theme Styling Options.
+msgctxt "label"
+msgid "Nav Secondary Background"
+msgstr ""
+
+#. translators: ACF field group: Theme Styling Options.
 msgctxt "label"
 msgid "Nav Secondary Label"
 msgstr ""
@@ -2276,6 +2295,11 @@ msgstr ""
 #. translators: ACF field group: Block - Listing, Shared - Taxonomy.
 msgctxt "label"
 msgid "Resource Type"
+msgstr ""
+
+#. translators: ACF field group: Header Settings.
+msgctxt "label"
+msgid "Reverse Button Colours"
 msgstr ""
 
 #. translators: ACF field group: Block - Banner.

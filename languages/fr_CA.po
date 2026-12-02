@@ -3,7 +3,7 @@
 # This file is distributed under the same license as the Wicket Theme package.
 msgid ""
 msgstr ""
-"Project-Id-Version: Wicket 2.1.43\n"
+"Project-Id-Version: Wicket 2.1.50\n"
 "Report-Msgid-Bugs-To: https://wicket.io\n"
 "POT-Creation-Date: 2026-09-29T20:11:47+00:00\n"
 "PO-Revision-Date: 2026-09-29 20:12+0000\n"
@@ -1027,6 +1027,11 @@ msgctxt "label"
 msgid "Button"
 msgstr "Bouton"
 
+#. translators: ACF field group: Header Settings.
+msgctxt "label"
+msgid "Button Label"
+msgstr "Libellé du bouton"
+
 #. translators: ACF field group: Header Settings, Block - Banner, Shared - Button Style.
 msgctxt "label"
 msgid "Button Style"
@@ -1111,6 +1116,11 @@ msgstr "Carte : afficher la date de publication"
 msgctxt "label"
 msgid "Carets"
 msgstr "Carets"
+
+#. translators: ACF field group: Header Settings.
+msgctxt "label"
+msgid "Cart & Search"
+msgstr "Panier et recherche"
 
 #. translators: ACF field group: Block - Listing, Shared - Taxonomy.
 msgctxt "label"
@@ -2031,6 +2041,15 @@ msgid "Nav Main Label"
 msgstr "Libellé de la navigation principale"
 
 #. translators: ACF field group: Theme Styling Options.
+msgid "Nav Main Label Hover"
+msgstr "Libellé de la navigation principale au survol"
+
+#. translators: ACF field group: Theme Styling Options.
+msgctxt "label"
+msgid "Nav Secondary Background"
+msgstr "Arrière-plan de la navigation secondaire"
+
+#. translators: ACF field group: Theme Styling Options.
 msgctxt "label"
 msgid "Nav Secondary Label"
 msgstr "Libellé de la navigation secondaire"
@@ -2281,6 +2300,11 @@ msgstr "Taxonomie des ressources"
 msgctxt "label"
 msgid "Resource Type"
 msgstr "Type de ressource"
+
+#. translators: ACF field group: Header Settings.
+msgctxt "label"
+msgid "Reverse Button Colours"
+msgstr "Inverser les couleurs du bouton"
 
 #. translators: ACF field group: Block - Banner.
 msgctxt "label"

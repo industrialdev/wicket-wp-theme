@@ -80,7 +80,7 @@ $member_portal_button_style = get_field('member_portal_button_style', 'options')
 $member_portal_button_reversed = get_field('member_portal_button_reversed', 'options');
 $member_portal_button_label = apply_filters(
     'wicket_member_portal_button_label',
-    get_field('member_portal_button_label', 'options') ?: __('Member Portal', 'wicket'),
+    get_field('member_portal_button_label', 'options') ?: _x('Member Portal', 'button label', 'wicket-theme'),
     $nav_state
 );
 
@@ -299,7 +299,8 @@ if ($nav_state == 'logged_out') {
         'variant'  => $login_logout_button_style,
         'reversed' => $login_logout_button_reversed,
         'a_tag'    => true,
-        'label'    => __('Login', 'wicket'),
+        /* translators: Header button label: log in to the site. */
+        'label'    => _x('Login', 'button label', 'wicket-theme'),
         'classes'  => ['login-button', 'mx-4', 'items-center', 'hidden', 'lg:inline-flex'],
         'link'     => get_option('wp_cassify_base_url') . 'login?service=' . $referrer,
         'atts'     => ['x-show="! searchOpen"', 'x-cloak'],
@@ -311,7 +312,8 @@ if ($nav_state == 'logged_out') {
                             'variant'  => $login_logout_button_style,
                             'reversed' => $login_logout_button_reversed,
                             'a_tag'    => true,
-                            'label'    => __('Logout', 'wicket'),
+                            /* translators: Header menu item: log out of the site. */
+                            'label'    => _x('Logout', 'button label', 'wicket-theme'),
                             'classes'  => ['logout-button', 'mx-4', 'items-center', 'hidden', 'lg:inline-flex'],
                             'link'     => wp_logout_url(),
                             'atts'     => ['x-show="! searchOpen"', 'x-cloak'],
@@ -607,7 +609,8 @@ if ($nav_state == 'logged_out') {
 // Conditional login/logout buttons
 if ($nav_state == 'logged_out') {
     get_component('button', [
-        'label'    => __('Login', 'wicket'),
+        /* translators: Header button label: log in to the site. */
+        'label'    => _x('Login', 'button label', 'wicket-theme'),
         'variant'  => $login_logout_button_style,
         'reversed' => $login_logout_button_reversed,
         'a_tag'    => true,
@@ -616,7 +619,8 @@ if ($nav_state == 'logged_out') {
     ]);
 } else {
     get_component('button', [
-        'label'    => __('Logout', 'wicket'),
+        /* translators: Header menu item: log out of the site. */
+        'label'    => _x('Logout', 'button label', 'wicket-theme'),
         'variant'  => $login_logout_button_style,
         'reversed' => $login_logout_button_reversed,
         'a_tag'    => true,

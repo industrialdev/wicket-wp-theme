@@ -397,6 +397,9 @@ _x('Brands', 'label', 'wicket-theme');
 /* translators: ACF field group: Block - Card. */
 _x('Button', 'label', 'wicket-theme');
 
+/* translators: ACF field group: Header Settings. */
+_x('Button Label', 'label', 'wicket-theme');
+
 /* translators: ACF field group: Header Settings, Block - Banner, Shared - Button Style. */
 _x('Button Style', 'label', 'wicket-theme');
 
@@ -450,6 +453,9 @@ __('Card: Show Published Date', 'wicket-theme');
 
 /* translators: ACF field group: Block - Sidebar/Contextual Nav. */
 _x('Carets', 'label', 'wicket-theme');
+
+/* translators: ACF field group: Header Settings. */
+_x('Cart & Search', 'label', 'wicket-theme');
 
 /* translators: ACF field group: Block - Listing, Shared - Taxonomy. */
 _x('Categories', 'label', 'wicket-theme');
@@ -1037,6 +1043,12 @@ _x('Nav Main Highlight', 'label', 'wicket-theme');
 _x('Nav Main Label', 'label', 'wicket-theme');
 
 /* translators: ACF field group: Theme Styling Options. */
+__('Nav Main Label Hover', 'wicket-theme');
+
+/* translators: ACF field group: Theme Styling Options. */
+_x('Nav Secondary Background', 'label', 'wicket-theme');
+
+/* translators: ACF field group: Theme Styling Options. */
 _x('Nav Secondary Label', 'label', 'wicket-theme');
 
 /* translators: ACF field group: Theme Styling Options. */
@@ -1194,6 +1206,9 @@ _x('Resource Type', 'label', 'wicket-theme');
 
 /* translators: ACF field group: Block - Listing, Shared - Post Type. */
 _x('Resources', 'label', 'wicket-theme');
+
+/* translators: ACF field group: Header Settings. */
+_x('Reverse Button Colours', 'label', 'wicket-theme');
 
 /* translators: ACF field group: Block - Banner. */
 _x('Reversed', 'label', 'wicket-theme');
