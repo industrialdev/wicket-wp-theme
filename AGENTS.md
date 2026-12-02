@@ -19,6 +19,7 @@ For the package map (block template inventory, styling architecture, custom hook
 - `composer install` installs PHP dependencies.
 - `composer test` / `composer test:unit` run the Pest suites.
 - `composer lint` / `composer format` check / fix PHP formatting (php-cs-fixer).
+- `composer i18n:acf` regenerates `languages/acf-strings.php` after changes to `acf-json/`, so ACF field strings reach the `.pot`. Commit both.
 - `composer setup-hooks` installs `.ci/pre-push`.
 
 ## Coding Style & Naming Conventions
