@@ -77,9 +77,10 @@ if (is_user_logged_in()) {
  ** "Member Portal" link.
  */
 $member_portal_button_style = get_field('member_portal_button_style', 'options') ?? 'secondary';
+$member_portal_button_reversed = get_field('member_portal_button_reversed', 'options');
 $member_portal_button_label = apply_filters(
     'wicket_member_portal_button_label',
-    _x('Member Portal', 'button label', 'wicket-theme'),
+    get_field('member_portal_button_label', 'options') ?: __('Member Portal', 'wicket'),
     $nav_state
 );
 
@@ -87,12 +88,14 @@ $member_portal_button_label = apply_filters(
  ** "Login/Logout" link.
  */
 $login_logout_button_style = get_field('login_logout_button_style', 'options') ?? 'ghost';
+$login_logout_button_reversed = get_field('login_logout_button_reversed', 'options');
 
 /**
  ** Set "Become a Member" link.
  */
 $display_bam_link = get_field('display_bam_link', 'options') ?? true;
 $bam_button_style = get_field('bam_button_style', 'options') ?? 'primary';
+$bam_button_reversed = get_field('bam_button_reversed', 'options');
 $bam_link_array = get_field('bam_link', 'options');
 
 $bam_url = $default_account_path;
@@ -113,6 +116,7 @@ if (is_array($bam_link_array)) {
  */
 $display_create_account_link = get_field('display_create_account_link', 'options') ?? true;
 $create_account_button_style = get_field('create_account_button_style', 'options') ?? 'primary';
+$create_account_button_reversed = get_field('create_account_button_reversed', 'options');
 $create_account_link_array = get_field('create_account_link', 'options');
 
 $create_account_url = $default_account_path;
@@ -167,6 +171,10 @@ $primary_nav_items_structured = wicket_generate_structured_menu($primary_nav_ite
 // Data formatted for Alpine
 $show_search = get_field('secondary_nav_search_enabled', 'options') ? 'true' : 'false';
 $show_cart = get_field('secondary_nav_cart_enabled', 'options') ? 'true' : 'false';
+$search_cart_button_reversed = (bool) get_field('search_cart_button_reversed', 'options');
+$cart_badge_colours = $search_cart_button_reversed
+    ? 'bg-[--text-button-label-reversed] text-[--text-button-label]'
+    : 'bg-[--text-button-label] text-white';
 $show_utility = !empty($utility_nav_items) ? 'true' : 'false';
 $sub_menu_dropdowns = get_field('mobile_menu_sub_menu_dropdowns', 'options') ? 'true' : 'false';
 ?>
@@ -190,6 +198,7 @@ foreach ($utility_nav_items as $utility_nav_item) {
         'classes' => ['utility-nav__link'],
         'target'  => $target,
         'url'     => $utility_nav_item->url,
+        'size'    => 'sm',
     ]);
     $utility_loop_index++;
 }
@@ -242,6 +251,7 @@ if ($nav_state == 'logged_out') {
     if ($display_create_account_link) {
         get_component('button', [
             'variant'     => $create_account_button_style,
+            'reversed'    => $create_account_button_reversed,
             'a_tag'       => true,
             'link_target' => $create_account_target_attr,
             'link'        => $create_account_url,
@@ -254,6 +264,7 @@ if ($nav_state == 'logged_out') {
     if ($display_bam_link) {
         get_component('button', [
             'variant'     => $bam_button_style,
+            'reversed'    => $bam_button_reversed,
             'a_tag'       => true,
             'link'        => $bam_url,
             'classes'     => ['become-a-member-button', 'mr-4'],
@@ -272,37 +283,38 @@ if ($nav_state == 'logged_out') {
     ]);
 } elseif ($nav_state == 'logged_in_member') {
     get_component('button', [
-        'variant' => $member_portal_button_style,
-        'a_tag'   => true,
-        'link'    => $account_center_landing,
-        'classes' => ['member-portal-button', 'hidden', 'md:inline-flex'],
-        'label'   => $member_portal_button_label,
-        'atts'    => ['x-show="! searchOpen"', 'x-cloak'],
+        'variant'  => $member_portal_button_style,
+        'reversed' => $member_portal_button_reversed,
+        'a_tag'    => true,
+        'link'     => $account_center_landing,
+        'classes'  => ['member-portal-button', 'hidden', 'md:inline-flex'],
+        'label'    => $member_portal_button_label,
+        'atts'     => ['x-show="! searchOpen"', 'x-cloak'],
     ]);
 }
 ?>
                     <?php if ($nav_state == 'logged_out') : ?>
                         <?php
     get_component('button', [
-        'variant' => $login_logout_button_style,
-        'a_tag'   => true,
-        /* translators: Header button label: log in to the site. */
-        'label'   => _x('Login', 'button label', 'wicket-theme'),
-        'classes' => ['login-button', 'mx-4', 'items-center', 'hidden', 'lg:inline-flex'],
-        'link'    => get_option('wp_cassify_base_url') . 'login?service=' . $referrer,
-        'atts'    => ['x-show="! searchOpen"', 'x-cloak'],
+        'variant'  => $login_logout_button_style,
+        'reversed' => $login_logout_button_reversed,
+        'a_tag'    => true,
+        'label'    => __('Login', 'wicket'),
+        'classes'  => ['login-button', 'mx-4', 'items-center', 'hidden', 'lg:inline-flex'],
+        'link'     => get_option('wp_cassify_base_url') . 'login?service=' . $referrer,
+        'atts'     => ['x-show="! searchOpen"', 'x-cloak'],
     ]);
                         ?>
                     <?php else : ?>
                         <?php
                         get_component('button', [
-                            'variant' => $login_logout_button_style,
-                            'a_tag'   => true,
-                            /* translators: Header menu item: log out of the site. */
-                            'label'   => _x('Logout', 'button label', 'wicket-theme'),
-                            'classes' => ['logout-button', 'mx-4', 'items-center', 'hidden', 'lg:inline-flex'],
-                            'link'    => wp_logout_url(),
-                            'atts'    => ['x-show="! searchOpen"', 'x-cloak'],
+                            'variant'  => $login_logout_button_style,
+                            'reversed' => $login_logout_button_reversed,
+                            'a_tag'    => true,
+                            'label'    => __('Logout', 'wicket'),
+                            'classes'  => ['logout-button', 'mx-4', 'items-center', 'hidden', 'lg:inline-flex'],
+                            'link'     => wp_logout_url(),
+                            'atts'     => ['x-show="! searchOpen"', 'x-cloak'],
                         ]);
                         ?>
                     <?php endif; ?>
@@ -325,7 +337,7 @@ if ($nav_state == 'logged_out') {
                     <!-- Start search button states -->
                     <button x-on:click="searchOpen = ! searchOpen; if(searchOpen){$dispatch('close-mobile-menu')};"
                         x-on:close-mobile-search.window="searchOpen = false" x-show="showSearch" x-cloak
-                        class="search-toggle-button mx-4">
+                        class="search-toggle-button<?php echo $search_cart_button_reversed ? ' search-toggle-button--reversed' : ''; ?> mx-4">
                         <span x-show="! searchOpen" x-cloak>
                             <?php
                             get_component('icon', [
@@ -348,7 +360,7 @@ get_component('icon', [
                     <!-- End search button states -->
 
                     <div class="relative flex" x-show="showCart">
-                        <span class="cart-customlocation absolute top-[5px] right-[5px] bg-[--text-button-label] rounded-full text-white text-sm w-5 h-5 flex text-xs items-center justify-center no-underline">
+                        <span class="cart-customlocation absolute top-[5px] right-[5px] <?php echo $cart_badge_colours; ?> rounded-full text-sm w-5 h-5 flex text-xs items-center justify-center no-underline">
                             <?php
 if (class_exists('WooCommerce')) {
     echo WC()->cart->get_cart_contents_count();
@@ -357,6 +369,7 @@ if (class_exists('WooCommerce')) {
                         </span>
                         <?php get_component('button', [
                             'variant'     => 'ghost',
+                            'reversed'    => $search_cart_button_reversed,
                             'link'        => $cart_path,
                             'a_tag'       => true,
                             'label'       => '',
@@ -552,6 +565,7 @@ if ($nav_state == 'logged_out') {
     if ($display_create_account_link) {
         get_component('button', [
             'variant'     => $create_account_button_style,
+            'reversed'    => $create_account_button_reversed,
             'a_tag'       => true,
             'link'        => $create_account_url,
             'link_target' => $create_account_target_attr,
@@ -563,6 +577,7 @@ if ($nav_state == 'logged_out') {
     if ($display_bam_link) {
         get_component('button', [
             'variant'     => $bam_button_style,
+            'reversed'    => $bam_button_reversed,
             'a_tag'       => true,
             'link'        => $bam_url,
             'link_target' => $bam_target_attr,
@@ -579,11 +594,12 @@ if ($nav_state == 'logged_out') {
     ]);
 } elseif ($nav_state == 'logged_in_member') {
     get_component('button', [
-        'variant' => $member_portal_button_style,
-        'a_tag'   => true,
-        'link'    => $account_center_landing,
-        'classes' => ['member-portal-button-mobile', 'w-full', 'mb-3', 'justify-center'],
-        'label'   => $member_portal_button_label,
+        'variant'  => $member_portal_button_style,
+        'reversed' => $member_portal_button_reversed,
+        'a_tag'    => true,
+        'link'     => $account_center_landing,
+        'classes'  => ['member-portal-button-mobile', 'w-full', 'mb-3', 'justify-center'],
+        'label'    => $member_portal_button_label,
     ]);
 }
 ?>
@@ -591,21 +607,21 @@ if ($nav_state == 'logged_out') {
 // Conditional login/logout buttons
 if ($nav_state == 'logged_out') {
     get_component('button', [
-        /* translators: Header button label: log in to the site. */
-        'label'   => _x('Login', 'button label', 'wicket-theme'),
-        'variant' => $login_logout_button_style,
-        'a_tag'   => true,
-        'classes' => ['login-button-mobile', 'mb-2', 'w-full', 'justify-center'],
-        'link'    => get_option('wp_cassify_base_url') . 'login?service=' . $referrer,
+        'label'    => __('Login', 'wicket'),
+        'variant'  => $login_logout_button_style,
+        'reversed' => $login_logout_button_reversed,
+        'a_tag'    => true,
+        'classes'  => ['login-button-mobile', 'mb-2', 'w-full', 'justify-center'],
+        'link'     => get_option('wp_cassify_base_url') . 'login?service=' . $referrer,
     ]);
 } else {
     get_component('button', [
-        /* translators: Header menu item: log out of the site. */
-        'label'   => _x('Logout', 'button label', 'wicket-theme'),
-        'variant' => $login_logout_button_style,
-        'a_tag'   => true,
-        'classes' => ['logout-button-mobile', 'mb-2', 'w-full', 'justify-center'],
-        'link'    => wp_logout_url(),
+        'label'    => __('Logout', 'wicket'),
+        'variant'  => $login_logout_button_style,
+        'reversed' => $login_logout_button_reversed,
+        'a_tag'    => true,
+        'classes'  => ['logout-button-mobile', 'mb-2', 'w-full', 'justify-center'],
+        'link'     => wp_logout_url(),
     ]);
 }
 ?>
@@ -795,6 +811,7 @@ foreach ($secondary_nav_items as $secondary_nav_item) {
             'classes' => ['utility-nav-mobile__item'],
             'target'  => $target,
             'url'     => $utility_nav_item->url,
+            'size'    => 'sm',
         ]);
     }
                 ?>

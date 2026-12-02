@@ -3048,6 +3048,9 @@ video {
 .bg-\[--bg-white\]{
   background-color: var(--bg-white);
 }
+.bg-\[--text-button-label-reversed\]{
+  background-color: var(--text-button-label-reversed);
+}
 .bg-\[--text-button-label\]{
   background-color: var(--text-button-label);
 }
@@ -68360,6 +68363,9 @@ video {
 .text-\[--state-error\]{
   color: var(--state-error);
 }
+.text-\[--text-button-label\]{
+  color: var(--text-button-label);
+}
 .text-\[var\(--interactive\2c \#0044C1\)\]{
   color: var(--interactive,#0044C1);
 }
@@ -90561,6 +90567,11 @@ video {
 .ring-opacity-95{
   --tw-ring-opacity: 0.95;
 }
+.blur{
+  --tw-blur: blur(8px);
+  -webkit-filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
+}
 .drop-shadow-2xl{
   --tw-drop-shadow: drop-shadow(0 25px 25px rgb(0 0 0 / 0.15));
   -webkit-filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
@@ -92787,6 +92798,7 @@ form p.wicket-form-help-text.secondary-nav .component-filter-form__see-more,
 .main-nav__single-menu-item .component-filter-form__see-more:hover, .main-nav__single-menu-item .component-filter-form__see-more:focus, .main-nav__single-menu-item .component-filter-form__see-more:active, .main-nav__single-menu-item .component-filter-form__see-more.open,.component-filter-form__see-more.single-nav-item-mobile:hover,.component-filter-form__see-more.single-nav-item-mobile:focus,.component-filter-form__see-more.single-nav-item-mobile:active,.component-filter-form__see-more.single-nav-item-mobile.open{
   border-color: var(--nav-main-border-interactive);
   background-color: var(--nav-main-highlight);
+  color: var(--nav-main-label-hover);
 }
 .main-nav__single-menu-item .component-filter-form__see-more.open .fa-caret-down,.component-filter-form__see-more.single-nav-item-mobile.open .fa-caret-down{
   --tw-rotate: 180deg;
@@ -92874,6 +92886,7 @@ form p.wicket-form-help-text.secondary-nav .component-filter-form__see-more,
 .component-filter-form__see-more.single-nav-item-mobile:hover,.component-filter-form__see-more.single-nav-item-mobile:focus,.component-filter-form__see-more.single-nav-item-mobile:active,.component-filter-form__see-more.single-nav-item-mobile.open{
   border-color: var(--nav-main-border-interactive);
   background-color: var(--nav-main-highlight);
+  color: var(--nav-main-label-hover);
 }
 .component-filter-form__see-more.single-nav-item-mobile.open .fa-caret-down{
   --tw-rotate: 180deg;
@@ -93208,6 +93221,7 @@ form p.wicket-form-help-text.secondary-nav .component-link,
 .main-nav__single-menu-item .component-link:hover, .main-nav__single-menu-item .component-link:focus, .main-nav__single-menu-item .component-link:active, .main-nav__single-menu-item .component-link.open, .component-link.single-nav-item-mobile:hover, .component-link.single-nav-item-mobile:focus, .component-link.single-nav-item-mobile:active, .component-link.single-nav-item-mobile.open{
   border-color: var(--nav-main-border-interactive);
   background-color: var(--nav-main-highlight);
+  color: var(--nav-main-label-hover);
 }
 .main-nav__single-menu-item .component-link.open .fa-caret-down, .component-link.single-nav-item-mobile.open .fa-caret-down{
   --tw-rotate: 180deg;
@@ -93295,6 +93309,7 @@ form p.wicket-form-help-text.secondary-nav .component-link,
 .component-link.single-nav-item-mobile:hover, .component-link.single-nav-item-mobile:focus, .component-link.single-nav-item-mobile:active, .component-link.single-nav-item-mobile.open{
   border-color: var(--nav-main-border-interactive);
   background-color: var(--nav-main-highlight);
+  color: var(--nav-main-label-hover);
 }
 .component-link.single-nav-item-mobile.open .fa-caret-down{
   --tw-rotate: 180deg;
@@ -97927,6 +97942,7 @@ header .main-nav__dropdown-menu-item:active, header .main-nav__dropdown-menu-ite
 header .main-nav__dropdown-menu-item:hover, header .main-nav__dropdown-menu-item:focus, header .main-nav__dropdown-menu-item:active, header .main-nav__dropdown-menu-item.open, header .main-nav__mega-menu-item:hover, header .main-nav__mega-menu-item:focus, header .main-nav__mega-menu-item:active, header .main-nav__mega-menu-item.open{
   border-color: var(--nav-main-border-interactive);
   background-color: var(--nav-main-highlight);
+  color: var(--nav-main-label-hover);
 }
 header .main-nav__dropdown-menu-item.open .fa-caret-down, header .main-nav__mega-menu-item.open .fa-caret-down{
   --tw-rotate: 180deg;
@@ -98073,6 +98089,7 @@ header .main-nav-mobile .nav-mega-parent-item-mobile-wrap:active,
 header .main-nav-mobile .nav-mega-parent-item-mobile-wrap.open{
   border-color: var(--nav-main-border-interactive);
   background-color: var(--nav-main-highlight);
+  color: var(--nav-main-label-hover);
 }
 header .main-nav-mobile .nav-parent-item-mobile-wrap.open .fa-caret-down,
 header .main-nav-mobile .nav-mega-parent-item-mobile-wrap.open .fa-caret-down{
@@ -98128,6 +98145,26 @@ header .search-toggle-button:focus{
   text-decoration-line: underline;
 }
 header .search-toggle-button:active{
+  background-color: var(--highlight-light);
+  color: var(--text-button-label);
+}
+header .search-toggle-button--reversed{
+  background-color: transparent;
+  color: var(--text-button-label-reversed);
+}
+header .search-toggle-button--reversed:hover{
+  background-color: var(--bg-interactive-reversed);
+  color: var(--text-button-label);
+  -webkit-text-decoration-line: underline;
+  text-decoration-line: underline;
+}
+header .search-toggle-button--reversed:focus{
+  background-color: var(--highlight-light);
+  color: var(--text-button-label);
+  -webkit-text-decoration-line: underline;
+  text-decoration-line: underline;
+}
+header .search-toggle-button--reversed:active{
   background-color: var(--highlight-light);
   color: var(--text-button-label);
 }
@@ -98783,6 +98820,7 @@ form.wicket-form .wicket-form-field-wrapper,
   width: 100%;
   border-width: var(--border-main-nav-bottom);
   border-bottom-color: var(--nav-main-border);
+  background-color: var(--nav-secondary-bg);
   padding-left: 0.5rem;
   padding-right: 0.5rem;
   padding-top: 0.75rem;

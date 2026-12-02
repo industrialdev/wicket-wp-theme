@@ -5,6 +5,52 @@ This project adheres to [Semantic Versioning](https://semver.org/).
 
 <!-- new releases inserted below this line -->
 
+## [2.1.50] - 2026-11-17
+
+### Added
+- add reverse colours toggle for nav search and cart buttons
+
+### Fixed
+- rename nav search/cart reverse option and reverse the cart badge
+
+
+## [2.1.49] - 2026-11-09
+
+### Fixed
+- guard missing Sec-Fetch-Site header in REST rate limiter
+
+### Documentation
+- adopt the stack PR template format #norelease
+- state the atlas knowledge-base rule in AGENTS.md
+- streamline AGENTS.md and link atlas conventions
+- flatten end-user docs and link from README
+
+### Maintenance
+- **docs:** move engineering docs to atlas (A0012)
+
+
+## [2.1.48] - 2026-10-14
+
+### Added
+- add secondary nav background controls for header settings
+
+
+## [2.1.47] - 2026-10-07
+
+### Added
+- add "Reverse Button Colours" toggles for header buttons
+
+
+## [2.1.46] - 2026-10-07
+
+### Fixed
+- setting size argument for link component instead of new class
+
+### Maintenance
+- **ci:** fail closed when main moves before release push
+- updating utility nav link font size
+
+
 ## [2.1.45] - 2026-10-01
 
 ### Fixed
