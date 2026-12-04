@@ -78,11 +78,7 @@ if (is_user_logged_in()) {
  */
 $member_portal_button_style = get_field('member_portal_button_style', 'options') ?? 'secondary';
 $member_portal_button_reversed = get_field('member_portal_button_reversed', 'options');
-$member_portal_button_label = apply_filters(
-    'wicket_member_portal_button_label',
-    get_field('member_portal_button_label', 'options') ?: __('Member Portal', 'wicket'),
-    $nav_state
-);
+$member_portal_button_label = apply_filters('wicket_member_portal_button_label', get_field('member_portal_button_label', 'options') ?: __('Member Portal', 'wicket'), $nav_state);
 
 /**
  ** "Login/Logout" link.
