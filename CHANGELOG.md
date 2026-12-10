@@ -5,6 +5,13 @@ This project adheres to [Semantic Versioning](https://semver.org/).
 
 <!-- new releases inserted below this line -->
 
+## [2.1.51] - 2026-12-10
+
+### Maintenance
+- put the Member Portal label filter call on one line
+- sync PR template stub with agent-first spec
+
+
 ## [2.1.50] - 2026-11-17
 
 ### Added
