@@ -252,10 +252,10 @@ msgctxt "menu location"
 msgid "Footer Utility Menu"
 msgstr "Menu utilitaire du pied de page"
 
-#. translators: Separator between two dates in French date ranges; keep as à.
+#. translators: Separator between the two dates of a date range.
 msgctxt "date range separator"
-msgid "à"
-msgstr "à"
+msgid "to"
+msgstr "au"
 
 msgid "You do not have sufficient permissions to access this page."
 msgstr "Vous n'avez pas les autorisations nécessaires pour accéder à cette page."
