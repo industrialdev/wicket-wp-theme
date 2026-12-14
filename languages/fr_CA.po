@@ -242,7 +242,7 @@ msgstr "Menu de l'en-tête"
 
 msgctxt "menu location"
 msgid "Social Menu"
-msgstr "Menu des réseaux sociaux"
+msgstr "Menu des médias sociaux"
 
 msgctxt "menu location"
 msgid "Secondary Footer Menu"
@@ -927,7 +927,7 @@ msgstr "Bordure séparateur du pied de page"
 #. translators: ACF field group: Theme Styling Options.
 msgctxt "label"
 msgid "Border Footer Social"
-msgstr "Bordure réseaux sociaux du pied de page"
+msgstr "Bordure des médias sociaux du pied de page"
 
 #. translators: ACF field group: Theme Styling Options.
 msgctxt "label"
@@ -1165,7 +1165,7 @@ msgstr "Catégories -> Non classé"
 #. translators: ACF field group: Block - Banner.
 msgctxt "label"
 msgid "Centre"
-msgstr "Centré"
+msgstr "Centre"
 
 #. translators: ACF field group: Block - Accordion, Block - Sidebar/Contextual Nav.
 msgctxt "label"
@@ -1669,7 +1669,7 @@ msgstr "Masquer dans les listes"
 #. translators: ACF field group: Footer Settings.
 msgctxt "label"
 msgid "Hide social links"
-msgstr "Masquer les liens vers les réseaux sociaux"
+msgstr "Masquer les liens vers les médias sociaux"
 
 #. translators: ACF field group: Theme Styling Options.
 msgctxt "label"
@@ -1980,19 +1980,19 @@ msgstr "Texte de l'infolettre du pied de page"
 
 #. translators: ACF field group: Theme Styling Options.
 msgid "Nav Footer Social Background"
-msgstr "Arrière-plan des réseaux sociaux du pied de page"
+msgstr "Arrière-plan des médias sociaux du pied de page"
 
 #. translators: ACF field group: Theme Styling Options.
 msgid "Nav Footer Social Border Hover"
-msgstr "Bordure au survol des réseaux sociaux du pied de page"
+msgstr "Bordure au survol des médias sociaux du pied de page"
 
 #. translators: ACF field group: Theme Styling Options.
 msgid "Nav Footer Social Text"
-msgstr "Texte des réseaux sociaux du pied de page"
+msgstr "Texte des médias sociaux du pied de page"
 
 #. translators: ACF field group: Theme Styling Options.
 msgid "Nav Footer Social Text Hover"
-msgstr "Texte au survol des réseaux sociaux du pied de page"
+msgstr "Texte au survol des médias sociaux du pied de page"
 
 #. translators: ACF field group: Theme Styling Options.
 msgctxt "label"
@@ -2426,7 +2426,7 @@ msgstr "Logo du site"
 #. translators: ACF field group: Footer Settings.
 msgctxt "label"
 msgid "Social Links"
-msgstr "Liens vers les réseaux sociaux"
+msgstr "Liens vers les médias sociaux"
 
 #. translators: ACF field group: Global Settings.
 msgctxt "label"
@@ -2436,12 +2436,12 @@ msgstr "Liens vers les médias sociaux"
 #. translators: ACF field group: Theme Styling Options.
 msgctxt "label"
 msgid "Social Media Radius"
-msgstr "Rayon des médias sociaux"
+msgstr "Rayon des coins des icônes de médias sociaux"
 
 #. translators: ACF field group: Footer Settings.
 msgctxt "label"
 msgid "Social Sharing"
-msgstr "Partage sur les réseaux sociaux"
+msgstr "Partage sur les médias sociaux"
 
 #. translators: ACF field group: Theme Styling Options.
 msgctxt "label"
@@ -2992,7 +2992,7 @@ msgstr "Créer un compte"
 #, php-format
 msgctxt "label"
 msgid "Published: %s"
-msgstr "Publié le : %s"
+msgstr "Publié le %s"
 
 msgctxt "accessibility label"
 msgid "Toggle Menu"
