@@ -5,6 +5,12 @@ This project adheres to [Semantic Versioning](https://semver.org/).
 
 <!-- new releases inserted below this line -->
 
+## [2.1.52] - 2026-12-14
+
+### Fixed
+- use theme table header colours on order details table
+
+
 ## [2.1.51] - 2026-12-10
 
 ### Maintenance
