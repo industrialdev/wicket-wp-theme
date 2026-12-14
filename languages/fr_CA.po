@@ -40,7 +40,7 @@ msgid "Go back to the Homepage"
 msgstr "Retourner à la page d'accueil"
 
 msgid "Use the Block controls in edit mode or on the right to add featured posts."
-msgstr "Utilisez les contrôles du bloc en mode édition ou à droite pour ajouter des publications en vedette."
+msgstr "Utilisez les contrôles du bloc en mode édition ou à droite pour ajouter des articles en vedette."
 
 #. translators: Default button label: download the file.
 msgctxt "button label"
@@ -111,7 +111,7 @@ msgid "Use the Block controls on the right to add manually related content."
 msgstr "Utilisez les contrôles du bloc à droite pour ajouter manuellement du contenu connexe."
 
 msgid "Use the Block controls in edit mode or on the right to add posts."
-msgstr "Utilisez les contrôles du bloc en mode édition ou à droite pour ajouter des publications."
+msgstr "Utilisez les contrôles du bloc en mode édition ou à droite pour ajouter des articles."
 
 #. translators: Admin page title for the theme options.
 msgctxt "label"
@@ -530,7 +530,7 @@ msgstr "Détermine si cet élément d'accordéon est ouvert par défaut au charg
 
 #. translators: ACF field group: Global Search Settings.
 msgid "Enter a comma separated list of the post IDs you want to exclude from the filters area of the search page. For example: \"12,58,4\". See the <a target=\"_blank\" href=\"/app/themes/wicket-wp-theme/custom/wp_terms_cheat_sheet.php\">cheat sheet</a> for available post IDs on this site (must be an admin)."
-msgstr "Entrez une liste, séparée par des virgules, des ID de publications à exclure de la zone des filtres de la page de recherche. Par exemple : « 12,58,4 ». Consultez l'<a target=\"_blank\" href=\"/app/themes/wicket-wp-theme/custom/wp_terms_cheat_sheet.php\">aide-mémoire</a> pour connaître les ID de publications disponibles sur ce site (accès administrateur requis)."
+msgstr "Entrez une liste, séparée par des virgules, des ID d'articles à exclure de la zone des filtres de la page de recherche. Par exemple : « 12,58,4 ». Consultez l'<a target=\"_blank\" href=\"/app/themes/wicket-wp-theme/custom/wp_terms_cheat_sheet.php\">aide-mémoire</a> pour connaître les ID d'articles disponibles sur ce site (accès administrateur requis)."
 
 #. translators: ACF field group: Global Search Settings.
 msgid "Enter a comma separated list of the post types you want displayed in the filters area of the search page. For example: \"news,resources\". See the <a target=\"_blank\" href=\"/app/themes/wicket-wp-theme/custom/wp_terms_cheat_sheet.php#post_types\">cheat sheet</a> for available post types on this site (must be an admin)."
@@ -554,7 +554,7 @@ msgstr "Copiez les classes de l'icône FontAwesome souhaitée à partir de https
 
 #. translators: ACF field group: Block - Listing.
 msgid "How many posts you would like to display per page."
-msgstr "Nombre de publications à afficher par page."
+msgstr "Nombre d'articles à afficher par page."
 
 #. translators: ACF field group: Block - Manually Related Content.
 msgid "If 'document' type is set and this field is left empty, the document title will be used here."
@@ -578,7 +578,7 @@ msgstr "Section d'infolettre affichée au-dessus du pied de page."
 
 #. translators: ACF field group: Block - Banner.
 msgid "Only available in single post pages."
-msgstr "Disponible seulement sur les pages de publication individuelle."
+msgstr "Disponible seulement sur les pages d'article individuel."
 
 #. translators: ACF field group: Block - Listing.
 msgid "Select the event categories you would like to appear in this listing."
@@ -598,7 +598,7 @@ msgstr "Sélectionnez les types de publications à afficher dans cette liste."
 
 #. translators: ACF field group: Block - Listing.
 msgid "Select the posts or pages you would like to exclude from results."
-msgstr "Sélectionnez les publications ou les pages à exclure des résultats."
+msgstr "Sélectionnez les articles ou les pages à exclure des résultats."
 
 #. translators: ACF field group: Block - Listing.
 msgid "Select the product categories you would like to appear in this listing."
@@ -1415,7 +1415,7 @@ msgstr "Exclure des résultats"
 #. translators: ACF field group: Global Search Settings.
 msgctxt "label"
 msgid "Excluded Post IDs"
-msgstr "ID des publications exclues"
+msgstr "ID des articles exclus"
 
 #. translators: ACF field group: Global Search Settings.
 msgctxt "label"
@@ -1683,7 +1683,7 @@ msgstr "Surbrillance pâle"
 
 #. translators: ACF field group: Block - Dynamically Related Content, Block - Dynamically Related Events.
 msgid "Highlight featured post(s)"
-msgstr "Mettre en évidence les publications en vedette"
+msgstr "Mettre en évidence les articles en vedette"
 
 #. translators: ACF field group: Block - Dynamically Related Events.
 msgctxt "label"
@@ -1911,7 +1911,7 @@ msgstr "Boutons de même largeur"
 
 #. translators: ACF field group: Block - Dynamically Related Content, Block - Dynamically Related Events.
 msgid "Maximum Number of Posts"
-msgstr "Nombre maximal de publications"
+msgstr "Nombre maximal d'articles"
 
 #. translators: ACF field group: Block - Listing, Shared - Post Type.
 msgctxt "label"
@@ -2110,7 +2110,7 @@ msgstr "Aucune image"
 
 #. translators: ACF field group: Block - Dynamically Related Content, Block - Dynamically Related Events.
 msgid "Number of featured post(s)"
-msgstr "Nombre de publications en vedette"
+msgstr "Nombre d'articles en vedette"
 
 #. translators: ACF field group: Block - Dynamically Related Content, Block - Dynamically Related Events.
 msgctxt "label"
@@ -2180,7 +2180,7 @@ msgstr "Plus/moins"
 #. translators: ACF field group: Block - Listing.
 msgctxt "label"
 msgid "Post Taxonomy"
-msgstr "Taxonomie des publications"
+msgstr "Taxonomie des articles"
 
 #. translators: ACF field group: Block - Listing, Block - Dynamically Related Content, Shared - Post Type.
 msgctxt "label"
@@ -2195,12 +2195,12 @@ msgstr "Filtres par type de publication"
 #. translators: ACF field group: Block - Post List, Block - Featured Posts, Block - Listing, Shared - Post Type.
 msgctxt "label"
 msgid "Posts"
-msgstr "Publications"
+msgstr "Articles"
 
 #. translators: ACF field group: Block - Listing, Global Search Settings.
 msgctxt "label"
 msgid "Posts Per Page"
-msgstr "Publications par page"
+msgstr "Articles par page"
 
 #. translators: ACF field group: Footer Settings, Header Settings, Block - Banner, Block - Call Out Card, Block - Contact Card, Block - Accordion, Shared - Button Style.
 msgctxt "label"
@@ -3126,11 +3126,11 @@ msgstr "Un bloc Wicket pour des événements connexes dynamiques."
 
 msgctxt "block title"
 msgid "Featured Posts"
-msgstr "Publications en vedette"
+msgstr "Articles en vedette"
 
 msgctxt "block description"
 msgid "A Wicket block for featured posts"
-msgstr "Un bloc Wicket pour des publications en vedette"
+msgstr "Un bloc Wicket pour des articles en vedette"
 
 msgctxt "block title"
 msgid "Icon Grid"
@@ -3158,11 +3158,11 @@ msgstr "Un bloc Wicket pour du contenu connexe choisi manuellement"
 
 msgctxt "block title"
 msgid "Post List"
-msgstr "Liste de publications"
+msgstr "Liste d'articles"
 
 msgctxt "block description"
 msgid "A Wicket block for post list"
-msgstr "Un bloc Wicket pour une liste de publications"
+msgstr "Un bloc Wicket pour une liste d'articles"
 
 msgctxt "block title"
 msgid "Search Form"
