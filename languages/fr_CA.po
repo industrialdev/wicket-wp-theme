@@ -3,7 +3,7 @@
 # This file is distributed under the same license as the Wicket Theme package.
 msgid ""
 msgstr ""
-"Project-Id-Version: Wicket 2.1.50\n"
+"Project-Id-Version: Wicket 2.1.52\n"
 "Report-Msgid-Bugs-To: https://wicket.io\n"
 "POT-Creation-Date: 2026-09-29T20:11:47+00:00\n"
 "PO-Revision-Date: 2026-09-29 20:12+0000\n"
