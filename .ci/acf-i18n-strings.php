@@ -23,11 +23,14 @@ $collect = function (array $fields, string $group) use (&$collect, &$strings, $t
         foreach ($textSettings as $setting => $context) {
             $value = $field[$setting] ?? '';
             if (is_string($value) && trim($value) !== '') {
+                // make-pot stores line breaks as LF, so the key must not carry CR.
+                $value = str_replace("\r\n", "\n", $value);
                 $strings[$context][$value][$group] = true;
             }
         }
         foreach ((array) ($field['choices'] ?? []) as $label) {
             if (is_string($label) && trim($label) !== '') {
+                $label = str_replace("\r\n", "\n", $label);
                 $strings['label'][$label][$group] = true;
             }
         }

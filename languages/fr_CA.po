@@ -630,10 +630,10 @@ msgstr "Les liens de partage sur les médias sociaux seront récupérés automat
 
 #. translators: ACF field group: Theme Styling Options.
 msgid ""
-"Use this to add custom fonts from CDN, for example:\n"
+"Use this to add custom fonts from CDN, for example:\n"
 "&lt;link rel=\"stylesheet\" href=\"https://use.typekit.net/bot2tyc.css\"&gt;"
 msgstr ""
-"Utilisez ce champ pour ajouter des polices personnalisées à partir d'un CDN, par exemple :\n"
+"Utilisez ce champ pour ajouter des polices personnalisées à partir d'un CDN, par exemple :\n"
 "&lt;link rel=\"stylesheet\" href=\"https://use.typekit.net/bot2tyc.css\"&gt;"
 
 #. translators: ACF field group: Block - Manually Related Content.

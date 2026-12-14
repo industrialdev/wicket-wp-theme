@@ -96,6 +96,8 @@ function wicket_acf_theme_field_keys(): array
  */
 function wicket_acf_translate_text(string $text, string $context): string
 {
+    // The .pot and .po keys use LF; an ACF value saved with CRLF would never match them.
+    $text = str_replace("\r\n", "\n", $text);
     $plain = preg_replace(['#<[^>]+>#', '#%(\d+\$)?[sdfu]#', '#&[a-z]+;#'], ' ', $text);
 
     return preg_match_all("/[\p{L}\p{N}][\p{L}\p{N}'’.-]*/u", $plain) <= 3
