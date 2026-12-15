@@ -5,6 +5,12 @@ This project adheres to [Semantic Versioning](https://semver.org/).
 
 <!-- new releases inserted below this line -->
 
+## [2.1.53] - 2026-12-15
+
+### Added
+- add filter for order-received member portal button label
+
+
 ## [2.1.52] - 2026-12-14
 
 ### Fixed
