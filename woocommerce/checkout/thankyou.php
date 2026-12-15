@@ -101,7 +101,7 @@ get_component('button', [
     'variant' => 'primary',
     'a_tag'   => true,
     'link'    => $acc_index_url,
-    'label'   => __('Go to Member Portal', 'wicket'),
+    'label'   => apply_filters('wicket_member_portal_thankyou_button_label', __('Go to Member Portal', 'wicket')),
     'classes' => ['!mb-8'],
 ]);
 
